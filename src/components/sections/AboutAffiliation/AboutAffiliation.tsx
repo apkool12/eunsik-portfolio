@@ -210,7 +210,7 @@ const AFFILIATION_CARDS: ActivityCard[] = [
     role: "컴퓨터공학과 42대 Byte 학생회 학생회장",
     org: "국립한밭대학교",
     start: "2025.12",
-    end: "Present",
+    end: "2026.11",
   },
   {
     id: "likelion-14",
@@ -336,14 +336,13 @@ const EXTERNAL_ACTIVITIES: ExternalActivity[] = [
     id: "daejeon-youth-network",
     title: "대전 청년 네트워크사업 참여",
     category: "Network",
-    period: "2026",
+    period: "2026.03 ~ 2026.11",
   },
   {
     id: "iwate-capstone",
-    title: "이와테대학교 국제캡스톤 디자인 참여",
+    title: "이와테대학교 국제캡스톤디자인 금상",
     category: "Global",
-    period: "2026",
-    status: "예정",
+    period: "2026.08 ~ 2026.09",
   },
 ];
 
